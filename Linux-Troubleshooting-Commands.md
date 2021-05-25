@@ -1,5 +1,11 @@
-## Ping a port
+An inspirational list of commands to find an entrypoint to debug problems on Linux servers.
 
-Check if a port on the local network is open:
+## Is the port open?
 
     nmap -p 3000 192.168.0.240
+
+## Is something running on a schedule?
+
+    crontab -l
+    
+    systemctl list-timers
