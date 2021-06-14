@@ -6,7 +6,7 @@ Intended as a springboard to find an appropriate solution to Linux related issue
     top
     strace
 
-## Is the port open?
+## Is the port open? "portping"
 
     nmap -p 3000 192.168.0.240
 
