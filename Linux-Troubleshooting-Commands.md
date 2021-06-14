@@ -19,3 +19,7 @@ Intended as a springboard to find an entrypoint to debug problems on Linux serve
     fsck
 
     fuser -v
+
+## Where do I put this file?
+
+[FHS 3.0](https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html)
