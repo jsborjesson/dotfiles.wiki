@@ -1,4 +1,4 @@
-An inspirational list of commands to find an entrypoint to debug problems on Linux servers.
+Intended as a springboard to find an entrypoint to debug problems on Linux servers.
 
 ## Is the port open?
 
