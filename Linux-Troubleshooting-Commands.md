@@ -1,4 +1,10 @@
-Intended as a springboard to find an entrypoint to debug problems on Linux servers.
+Intended as a springboard to find an appropriate solution to Linux related issues.
+
+## What's going on with this process?
+
+    htop
+    top
+    strace
 
 ## Is the port open?
 
