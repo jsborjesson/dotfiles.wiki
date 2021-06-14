@@ -10,6 +10,12 @@ Intended as a springboard to find an entrypoint to debug problems on Linux serve
     
     systemctl list-timers
 
+## Where is it?
+
+    which
+    whereis
+    locate
+
 ## Is something up with a filesystem?
 
     mount
