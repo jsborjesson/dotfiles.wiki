@@ -32,6 +32,10 @@ Intended as a springboard to find an appropriate solution to Linux related issue
 
     fuser -v
 
+## How do I remove a strangely named file?
+
+    rm -i *
+
 ## Where do I put this file?
 
 [FHS 3.0](https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html)
